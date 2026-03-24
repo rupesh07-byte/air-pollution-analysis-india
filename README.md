@@ -49,7 +49,8 @@ Created an interactive dashboard including:
 ---
 
 ## 📸 Dashboard Preview
-![Dashboard](dashboard.png)
+<img width="1278" height="727" alt="dashboard" src="https://github.com/user-attachments/assets/9faf2408-bb01-49d3-a315-d06d7a0fcd28" />
+
 
 ---
 
