@@ -57,7 +57,7 @@ Created an interactive dashboard including:
 ## 📁 Files Included
 - analysis.ipynb
 - Air_Pollution_Dashboard.pbix
-- clean_air_pollution.csv
+- sample_data.csv
 - dashboard.png
 
 ---
